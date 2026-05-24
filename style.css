@@ -3,3 +3,46 @@ body {
 }
 
 /* YOUR CSS CODE GOES HERE */
+
+/* Add these styles for the scatter plot visualization */
+#chart {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#tooltip {
+    background-color: #333;
+    color: #fff;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+    max-width: 250px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+#visualization {
+    margin-top: 20px;
+}
+
+/* Optional: Improve dropdown appearance */
+#x-metric, #y-metric {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+/* Responsive: Adjust for smaller screens */
+@media (max-width: 768px) {
+    #chart {
+        width: 100% !important;
+        height: 400px !important;
+    }
+    .container {
+        padding: 0 10px;
+    }
+}
